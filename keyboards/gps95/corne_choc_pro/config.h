@@ -4,10 +4,11 @@
 #define SERIAL_USART_TX_PIN GP12
 #define SPLIT_HAND_PIN GP21
 
-//for homerow mods
-#define TAPPING_TERM 175  //default 200
+//for homerow mods not sucking
+#define TAPPING_TERM 170  //default 200
 #define PERMISSIVE_HOLD   // Triggers mod if you tap another key while holding.
-#define FLOW_TAP_TERM 150 // Disables holds when typing quickly.
+#define CHORDAL_HOLD
+//#define FLOW_TAP_TERM 150 // Disables holds when typing quickly.
 
 //keyboard
 #define MK_3_SPEED//3 speed mode instead of accel
